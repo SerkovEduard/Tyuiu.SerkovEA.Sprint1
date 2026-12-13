@@ -1,4 +1,5 @@
-﻿using Tyuiu.SerkovEA.Sprint1.Task6.V4.Lib;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Tyuiu.SerkovEA.Sprint1.Task6.V4.Lib;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task6.V4.Test
 {
@@ -9,7 +10,7 @@ namespace Tyuiu.SerkovEA.Sprint1.Task6.V4.Test
         public void ValidExpression()
         {
             DataService ds = new DataService();
-            Assert.AreEqual("ванна", ds.FindWordsWithDoubleN("Я пошел в ванна"));
+            Assert.AreEqual("ванна", ds.CheckDoubleN("Я пошел в ванна"));
         }
     }
 }

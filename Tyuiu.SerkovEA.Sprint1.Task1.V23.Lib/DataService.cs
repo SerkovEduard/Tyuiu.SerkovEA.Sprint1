@@ -6,9 +6,9 @@ namespace Tyuiu.SerkovEA.Sprint1.Task1.V23.Lib
 {
     public class DataService : ISprint1Task1V23
     {
-        public Calculate(double x, double a)
+        public double Calculate(double x, double y)
         {
-            return (x * Math.PI) / (2 * a);
+            return (x * Math.PI) / (2 * y);
         }
     }
 }

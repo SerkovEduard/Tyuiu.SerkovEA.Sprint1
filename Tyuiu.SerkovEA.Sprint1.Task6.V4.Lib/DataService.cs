@@ -6,7 +6,7 @@ namespace Tyuiu.SerkovEA.Sprint1.Task6.V4.Lib
 {
     public class DataService : ISprint1Task6V4
     {
-        public FindWordsWithDoubleN(string text)
+        public string CheckDoubleN(string text)
         {
             var words = text.Split(new char[] { ' ', ',', '.', '!', '?' }, StringSplitOptions.RemoveEmptyEntries); var res = new List<string>(); foreach (var w in words) if (w.ToLower().Contains("нн")) res.Add(w); return string.Join(" ", res);
         }

@@ -6,7 +6,7 @@ namespace Tyuiu.SerkovEA.Sprint1.Task5.V2.Lib
 {
     public class DataService : ISprint1Task5V2
     {
-        public Calculate(double f)
+        public int FahrenheitToСelsius(double f)
         {
             return Convert.ToInt32((f - 32) * 5 / 9);
         }

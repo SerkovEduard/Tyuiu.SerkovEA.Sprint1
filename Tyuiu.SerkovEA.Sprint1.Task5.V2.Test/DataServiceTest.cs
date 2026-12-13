@@ -1,4 +1,5 @@
-﻿using Tyuiu.SerkovEA.Sprint1.Task5.V2.Lib;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Tyuiu.SerkovEA.Sprint1.Task5.V2.Lib;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task5.V2.Test
 {
@@ -9,7 +10,7 @@ namespace Tyuiu.SerkovEA.Sprint1.Task5.V2.Test
         public void ValidExpression()
         {
             DataService ds = new DataService();
-            Assert.AreEqual(100, ds.Calculate(212));
+            Assert.AreEqual(100, ds.FahrenheitToСelsius(212));
         }
     }
 }
