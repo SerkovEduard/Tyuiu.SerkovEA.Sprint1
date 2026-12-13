@@ -1,14 +1,37 @@
-using System;
-using Tyuiu.SerkovEA.Sprint1.Task1.V23.Lib;
+﻿using Tyuiu.SerkovEA.Sprint1.Task1.V23.Lib;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task1.V23
 {
-    class Program
+    internal class Program
     {
         static void Main(string[] args)
         {
-            Console.Write("Введите x: "); double x = Convert.ToDouble(Console.ReadLine()); Console.Write("Введите a: "); double a = Convert.ToDouble(Console.ReadLine()); Console.WriteLine("Результат: " + DataService.Calculate(x, a));
-            Console.ReadKey();
+            DataService ds = new DataService();
+
+            Console.Title = "Спринт #1 | Выполнил: Серков Е. А. | НТм25-1";
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* Спринт #1                                                               *");
+            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Задание #1                                                              *");
+            Console.WriteLine("* Вариант #23                                                             *");
+            Console.WriteLine("* Выполнил: Серков Егор Алексеевич | НТм25-1                              *");
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* УСЛОВИЕ:                                                                *");
+            Console.WriteLine("* Написать программу, которая вычисляет выражение (x*Pi)/(2*a) *");
+            Console.WriteLine("*                                                                         *");
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
+            Console.WriteLine("***************************************************************************");
+
+            Console.WriteLine("Введите x"); var x = Convert.ToDouble(Console.ReadLine().Replace(".", ",")); Console.WriteLine("Введите a"); var a = Convert.ToDouble(Console.ReadLine().Replace(".", ","));
+
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
+            Console.WriteLine("***************************************************************************");
+
+            Console.WriteLine(ds.Calculate(x, a));
+
+            Console.Read();
         }
     }
 }

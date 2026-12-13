@@ -1,5 +1,4 @@
-﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
-using Tyuiu.SerkovEA.Sprint1.Task4.V14.Lib;
+﻿using Tyuiu.SerkovEA.Sprint1.Task4.V14.Lib;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task4.V14.Test
 {
@@ -7,9 +6,10 @@ namespace Tyuiu.SerkovEA.Sprint1.Task4.V14.Test
     public class DataServiceTest
     {
         [TestMethod]
-        public void CheckedValid()
+        public void ValidExpression()
         {
-            Assert.AreEqual(0.236, DataService.Calculate(1, 2), 0.001);
+            DataService ds = new DataService();
+            Assert.AreEqual(0.236, ds.Calculate(1, 2), 0.001);
         }
     }
 }

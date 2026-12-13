@@ -1,14 +1,37 @@
-using System;
-using Tyuiu.SerkovEA.Sprint1.Task4.V14.Lib;
+﻿using Tyuiu.SerkovEA.Sprint1.Task4.V14.Lib;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task4.V14
 {
-    class Program
+    internal class Program
     {
         static void Main(string[] args)
         {
-            Console.Write("Введите x: "); double x = Convert.ToDouble(Console.ReadLine()); Console.Write("Введите y: "); double y = Convert.ToDouble(Console.ReadLine()); Console.WriteLine("Результат: " + DataService.Calculate(x, y));
-            Console.ReadKey();
+            DataService ds = new DataService();
+
+            Console.Title = "Спринт #1 | Выполнил: Серков Е. А. | НТм25-1";
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* Спринт #1                                                               *");
+            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Задание #4                                                              *");
+            Console.WriteLine("* Вариант #14                                                             *");
+            Console.WriteLine("* Выполнил: Серков Егор Алексеевич | НТм25-1                              *");
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* УСЛОВИЕ:                                                                *");
+            Console.WriteLine("* Написать программу, которая вычисляет результат по формуле *");
+            Console.WriteLine("*                                                                         *");
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
+            Console.WriteLine("***************************************************************************");
+
+            Console.WriteLine("Введите x"); var x = Convert.ToDouble(Console.ReadLine().Replace(".", ",")); Console.WriteLine("Введите y"); var y = Convert.ToDouble(Console.ReadLine().Replace(".", ","));
+
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
+            Console.WriteLine("***************************************************************************");
+
+            Console.WriteLine(ds.Calculate(x, y));
+
+            Console.Read();
         }
     }
 }

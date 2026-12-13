@@ -1,12 +1,14 @@
-﻿using System;
+﻿using tyuiu.cources.programming.interfaces.Sprint1;
+using System;
 using System.Collections.Generic;
-using System.Linq;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task5.V2.Lib
 {
-    public class DataService : ISprint1_Task5_V2
+    public class DataService : ISprint1Task5V2
     {
-        public static int Calculate(double f) { return Convert.ToInt32((f - 32) * 5 / 9); }
+        public Calculate(double f)
+        {
+            return Convert.ToInt32((f - 32) * 5 / 9);
+        }
     }
 }
-
