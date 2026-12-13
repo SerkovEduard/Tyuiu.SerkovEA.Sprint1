@@ -8,7 +8,8 @@ namespace Tyuiu.SerkovEA.Sprint1.Task1.V23.Lib
     {
         public double Calculate(double x, double y)
         {
-            return (x * Math.PI) / (2 * y);
+            return Math.Round((x * Math.PI) / (2 * y), 2);
+
         }
     }
 }
