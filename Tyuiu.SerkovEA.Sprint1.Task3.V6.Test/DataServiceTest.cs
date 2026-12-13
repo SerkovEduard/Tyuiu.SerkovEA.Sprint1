@@ -1,4 +1,4 @@
-using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Tyuiu.SerkovEA.Sprint1.Task3.V6.Lib;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task3.V6.Test
@@ -13,3 +13,4 @@ namespace Tyuiu.SerkovEA.Sprint1.Task3.V6.Test
         }
     }
 }
+

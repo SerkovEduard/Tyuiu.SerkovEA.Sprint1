@@ -1,4 +1,4 @@
-using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Tyuiu.SerkovEA.Sprint1.Task5.V2.Lib;
 
 namespace Tyuiu.SerkovEA.Sprint1.Task5.V2.Test
